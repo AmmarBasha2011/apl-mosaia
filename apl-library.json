@@ -3,7 +3,7 @@
  "package": "mosaia",
  "version": "1.0.0",
  "title": "مكتبة mosaia للغة APL",
- "description": "مكتبة mosaia للغة APL. كلمات عربية للغة APL تلف حزمة mosaia.",
+ "description": "التعامل مع منصة Mosaia للذكاء الاصطناعي بأسماء عربية: الحذف وإغلاق الاتصال.",
  "entry": "mosaia_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
